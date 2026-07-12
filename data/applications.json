@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "company": "Google",
+    "role": "Backend Developer",
+    "status": "applied",
+    "dateApplied": "2026-07-12",
+    "notes": "Referred by a friend"
+  },
+  {
+    "id": 2,
+    "company": "Microsoft",
+    "role": "Frontend Developer",
+    "status": "interview",
+    "dateApplied": "2026-06-20",
+    "notes": "Technical round scheduled"
+  },
+  {
+    "id": 3,
+    "company": "Amazon",
+    "role": "Software Engineer",
+    "status": "applied",
+    "dateApplied": "2026-07-01",
+    "notes": "Applied through referral"
+  },
+  {
+    "id": 4,
+    "company": "Meta",
+    "role": "Full Stack Developer",
+    "status": "rejected",
+    "dateApplied": "2026-05-15",
+    "notes": "Rejected after first interview"
+  },
+  {
+    "id": 5,
+    "company": "Flutterwave",
+    "role": "Backend Engineer",
+    "status": "offer",
+    "dateApplied": "2026-06-10",
+    "notes": "Offer received, negotiating salary"
+  },
+  {
+    "id": 6,
+    "company": "Andela",
+    "role": "Node.js Developer",
+    "status": "interview",
+    "dateApplied": "2026-07-05",
+    "notes": "Second round next week"
+  },
+  {
+    "id": 7,
+    "company": "Paystack",
+    "role": "API Developer",
+    "status": "applied",
+    "dateApplied": "2026-07-08",
+    "notes": "No response yet"
+  },
+  {
+    "id": 8,
+    "company": "MTN Ghana",
+    "role": "Software Developer",
+    "status": "rejected",
+    "dateApplied": "2026-04-22",
+    "notes": "Position filled internally"
+  },
+  {
+    "id": 9,
+    "company": "Deloitte",
+    "role": "IT Consultant",
+    "status": "applied",
+    "dateApplied": "2026-07-10",
+    "notes": "Referred by former intern"
+  },
+  {
+    "id": 10,
+    "company": "Shopify",
+    "role": "Backend Developer",
+    "status": "interview",
+    "dateApplied": "2026-06-28",
+    "notes": "Coding challenge passed"
+  }
+]
